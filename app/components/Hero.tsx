@@ -17,7 +17,7 @@ export default function Hero() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
               </span>
-              Available for immediate joining
+              Open to opportunities
             </span>
 
             <h1 className="mt-6 text-4xl font-bold tracking-tight text-white sm:text-6xl lg:text-7xl">
@@ -87,28 +87,28 @@ export default function Hero() {
                       name: <span className="text-emerald-400">&ldquo;Shubham&rdquo;</span>,
                     </p>
                     <p className="pl-4 text-zinc-300">
-                      role: <span className="text-emerald-400">&ldquo;Software Engineer&rdquo;</span>,
+                      role: <span className="text-emerald-400">&ldquo;Full Stack Dev&rdquo;</span>,
                     </p>
                     <p className="pl-4 text-zinc-300">
-                      focus: <span className="text-emerald-400">&ldquo;MERN Stack&rdquo;</span>,
+                      focus: <span className="text-emerald-400">&ldquo;React &middot; Next.js &middot; Node&rdquo;</span>,
                     </p>
                     <p className="pl-4 text-zinc-300">
                       speciality:{" "}
                       <span className="text-emerald-400">
-                        &ldquo;Scalable Web Apps&rdquo;
+                        &ldquo;AI Workflows &amp; Web Apps&rdquo;
                       </span>
                       ,
                     </p>
                     <p className="pl-4 text-zinc-300">
                       status:{" "}
-                      <span className="text-emerald-400">&ldquo;open to work&rdquo;</span>,
+                      <span className="text-emerald-400">&ldquo;open to opportunities&rdquo;</span>,
                     </p>
                     <p className="mt-2">
                       <span className="text-fuchsia-400">{"};"}</span>
                     </p>
                   </div>
                   <p className="text-xs text-zinc-500">
-                    {"// building scalable, full-stack web experiences"}
+                    {"// building full-stack products & AI automations"}
                   </p>
                 </div>
               </div>

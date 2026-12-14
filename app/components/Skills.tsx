@@ -8,7 +8,7 @@ export default function Skills() {
       <SectionHeading
         eyebrow="Expertise"
         title="Skills & Tech Stack"
-        description="A full-stack-adjacent skill set anchored in a deep specialization on the frontend."
+        description="A full-stack toolkit spanning modern web development, AI workflow automation, and cloud deployment."
       />
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

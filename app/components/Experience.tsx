@@ -8,7 +8,7 @@ export default function Experience() {
       <SectionHeading
         eyebrow="Career"
         title="Work Experience"
-        description="Two years of hands-on experience building responsive, high-performance interfaces across product and enterprise teams."
+        description="2+ years of experience building full-stack web applications, AI-powered automations, and high-performance user interfaces."
       />
 
       <div className="relative">

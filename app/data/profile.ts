@@ -2,17 +2,17 @@ export const profile = {
   name: "Shubham Bhadarage",
   role: "Software Engineer",
   summary:
-    "Software Engineer with 2+ years of experience delivering scalable web applications across modern frontend architectures, full-stack environments, and CMS platforms. Proficient in building responsive user interfaces, developing robust REST APIs, and optimizing database workflows using TypeScript, JavaScript (ES6+), and the MERN stack. Adept at performance optimization, reusable component design, and delivering seamless digital solutions from concept to deployment. Available for immediate joining.",
+    "Full Stack Developer with 2+ years of experience building web applications with React.js, Next.js, Node.js, and MongoDB. Experienced in AI workflow automation using n8n, LLM APIs, and the WhatsApp Cloud API. Hands-on with deployment using Docker, Nginx, and GitHub Actions CI/CD, and with publishing apps to the Google Play Store.",
   location: "Satara, India",
   phone: "+91-7620239098",
   email: "bhadarageshubham30@gmail.com",
   resumeUrl:
-    "https://drive.google.com/file/d/1lt0OkgaUneCOU6WuqWC21MEk45S1nRte/view?usp=drive_link",
+    "https://drive.google.com/file/d/1Hc173R2Wc1Oiyi-nQuBmX7wVEMnb0ih2/view?usp=sharing",
   links: {
     github: "https://github.com/Shubhamb13",
-    linkedin: "https://www.linkedin.com/in/shubham-bhadarage-548708236/",
+    linkedin: "https://www.linkedin.com/in/shubham-bhadarage/",
   },
-};
+}; 
 
 export const metrics = [
   {
@@ -41,16 +41,17 @@ export const experience = [
     period: "Jun 2026 - Present",
     current: true,
     points: [
-      "Developed 12+ full-stack features using React.js, Node.js, Express.js, and MongoDB, improving application functionality and user experience.",
-      "Integrated and managed 18+ REST APIs with MongoDB, ensuring efficient data handling and reliable frontend-backend communication.",
-      "Built automated communication pipelines and agentic AI workflows using n8n, webhooks, LLM APIs, and the WhatsApp Cloud API, reducing manual operational effort by ~70%.",
+      "Built automated communication pipelines and agentic AI workflows using n8n, webhooks, LLM APIs and the WhatsApp Cloud API, reducing manual operational effort by ~70%.",
+      "Engineered 12+ full-stack features using React.js, Next.js, Node.js, Express.js and MongoDB, integrating 18+ REST APIs.",
+      "Shipped a billing application using React.js and published it on the Google Play Store as an Android WebView app.",
+      "Deployed applications on an Nginx server using Docker, with a GitHub Actions CI/CD pipeline.",
     ],
   },
   {
-    role: "Trainee Engineer",
-    company: "Walstar Pvt. Ltd",
-    location: "Kolhapur, India",
-    period: "Jul 2024 - Feb 2026",
+    role: "Jr. Web Developer",
+    company: "AppCarter Pvt. Ltd",
+    location: "Pune, India",
+    period: "Jul 2024 - Jun 2026",
     current: false,
     points: [
       "Delivered 20+ responsive web interfaces with improved load speed by ~30%, ensuring smooth performance and cross-browser compatibility across major devices.",
@@ -127,10 +128,47 @@ export const skills = [
     items: [
       "React.js",
       "Next.js",
+      "Redux",
       "HTML5",
       "CSS3",
       "Tailwind CSS",
       "Responsive UI Design",
+    ],
+  },
+  {
+    group: "Backend & Databases",
+    icon: "server",
+    items: [
+      "Node.js",
+      "Express.js",
+      "RESTful APIs",
+      "PostgreSQL",
+      "MongoDB",
+      "MySQL",
+      "Redis (Fundamentals)",
+    ],
+  },
+  {
+    group: "Automation & Integrations",
+    icon: "workflow",
+    items: [
+      "n8n Workflow Automation",
+      "AI Agents",
+      "WhatsApp Cloud API",
+      "Webhooks",
+      "LLM APIs",
+    ],
+  },
+  {
+    group: "Cloud & DevOps",
+    icon: "cloud",
+    items: [
+      "AWS (Fundamentals)",
+      "Nginx",
+      "PM2",
+      "Linux VPS",
+      "Docker (Containerization)",
+      "CI/CD with GitHub Actions",
     ],
   },
   {
@@ -145,73 +183,26 @@ export const skills = [
     ],
   },
   {
-    group: "Automation & Integrations",
-    icon: "workflow",
-    items: [
-      "n8n Workflow Automation",
-      "AI Agents",
-      "WhatsApp Cloud API",
-      "Webhooks",
-      " LLM APIs",
-    ],
-  },
-  {
-    group: "Backend & APIs",
-    icon: "server",
-    items: ["Node.js", "Express.js", "RESTful API Development"],
-  },
-  {
-    group: "Databases",
-    icon: "database",
-    items: ["MySQL", "MongoDB", "Firebase (Basics)", "Redis (Fundamentals)"],
-  },
-  {
-    group: "Frameworks & Libraries",
-    icon: "code",
-    items: ["Redux", "Pandas (Basics)", "NumPy (Basics)"],
-  },
-  {
-    group: "Cloud & DevOps",
-    icon: "cloud",
-    items: [
-      "AWS (Fundamentals)",
-      "Microsoft Azure (Basics)",
-      "Docker (Containerization)",
-      "CI/CD with GitHub Actions",
-    ],
-  },
-  {
-    group: "Tools",
-    icon: "wrench",
-    items: [
-      "Git",
-      "GitHub",
-      "VS Code",
-      "Figma",
-      "Linux/Unix Environment",
-    ],
-  },
-  {
     group: "Core Concepts",
     icon: "book",
     items: [
       "Data Structures & Algorithms",
-      "OOP",
+      "Object-Oriented Programming",
       "DBMS",
-      "OS",
+      "Operating Systems",
       "Computer Networks",
     ],
   },
 ];
 
 export const certifications = [
-  "Full Stack Development (MERN Stack)",
   "React.js — QSpiders Academy",
   "MySQL — QSpiders Academy",
+  "Full Stack Development (MERN Stack)",
 ];
 
 export const education = {
-  degree: "Master of Computer Applications (MCA)",
+  degree: "Master of Computer Applications",
   institution: "Trinity Academy of Engineering, Pune",
   period: "Aug 2022 - Jun 2024",
 };

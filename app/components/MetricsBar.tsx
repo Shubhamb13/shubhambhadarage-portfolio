@@ -1,9 +1,9 @@
 export default function MetricsBar() {
   const items = [
-    { value: "30+", label: "Interfaces shipped & optimized" },
-    { value: "25+", label: "UI issues resolved" },
-    { value: "15+", label: "Client features delivered" },
-    { value: "20+", label: "API integrations managed" },
+    { value: "2+", label: "Years of experience" },
+    { value: "12+", label: "Full-stack features shipped" },
+    { value: "70%", label: "Manual effort reduced with AI" },
+    { value: "20+", label: "Responsive interfaces delivered" },
   ];
 
   return (
