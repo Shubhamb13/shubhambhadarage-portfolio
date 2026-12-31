@@ -90,9 +90,6 @@ export default function Hero() {
                       role: <span className="text-emerald-400">&ldquo;Full Stack Dev&rdquo;</span>,
                     </p>
                     <p className="pl-4 text-zinc-300">
-                      focus: <span className="text-emerald-400">&ldquo;React &middot; Next.js &middot; Node&rdquo;</span>,
-                    </p>
-                    <p className="pl-4 text-zinc-300">
                       speciality:{" "}
                       <span className="text-emerald-400">
                         &ldquo;AI Workflows &amp; Web Apps&rdquo;
